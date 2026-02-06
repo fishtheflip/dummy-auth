@@ -1,0 +1,60 @@
+export type Locale = "en" | "ru";
+
+type Dictionary = Record<string, string>;
+
+export const translations: Record<Locale, Dictionary> = {
+  en: {
+    "header.brand": "React / DummyJSON auth",
+    "header.login": "Login",
+    "header.logout": "Logout",
+    "header.loggedAs": "Logged as {email}",
+    "header.language": "Language",
+    "login.title": "Sign in",
+    "login.subtitle": "Use DummyJSON demo credentials or enter any valid account.",
+    "login.username": "Username",
+    "login.password": "Password",
+    "login.signIn": "Sign in",
+    "login.signingIn": "Signing in...",
+    "login.demo": "Demo user: {username} / {password}",
+    "login.error": "Login failed. Check the credentials and try again.",
+    "login.validation.required": "{field} is required.",
+    "login.validation.min": "{field} must be at least 3 characters.",
+    "dashboard.welcome": "Welcome back{suffix}",
+    "dashboard.jwt": "JWT-protected requests are enabled for this session.",
+    "dashboard.products": "Products",
+    "dashboard.showing": "Showing 12 items",
+    "dashboard.loadingProducts": "Loading products...",
+    "dashboard.loadError": "Could not load products. Try logging in again.",
+    "dashboard.addToCart": "Add to cart",
+    "notFound.title": "Page not found",
+    "notFound.body": "We could not find that route.",
+    "notFound.link": "Go to dashboard"
+  },
+  ru: {
+    "header.brand": "React / DummyJSON auth",
+    "header.login": "Вход",
+    "header.logout": "Выход",
+    "header.loggedAs": "Вход выполнен как {email}",
+    "header.language": "Язык",
+    "login.title": "Вход",
+    "login.subtitle": "Используйте демо-аккаунт DummyJSON или любой валидный аккаунт.",
+    "login.username": "Логин",
+    "login.password": "Пароль",
+    "login.signIn": "Войти",
+    "login.signingIn": "Выполняется вход...",
+    "login.demo": "Демо пользователь: {username} / {password}",
+    "login.error": "Не удалось войти. Проверьте данные и попробуйте снова.",
+    "login.validation.required": "Поле \"{field}\" обязательно.",
+    "login.validation.min": "Поле \"{field}\" должно быть минимум 3 символа.",
+    "dashboard.welcome": "С возвращением{suffix}",
+    "dashboard.jwt": "JWT-защищенные запросы включены для этой сессии.",
+    "dashboard.products": "Товары",
+    "dashboard.showing": "Показано 12 товаров",
+    "dashboard.loadingProducts": "Загрузка товаров...",
+    "dashboard.loadError": "Не удалось загрузить товары. Попробуйте войти снова.",
+    "dashboard.addToCart": "Добавить в корзину",
+    "notFound.title": "Страница не найдена",
+    "notFound.body": "Маршрут не найден.",
+    "notFound.link": "Перейти к дашборду"
+  }
+};
